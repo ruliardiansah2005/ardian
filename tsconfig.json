@@ -1,0 +1,32 @@
+{
+    "compilerOptions": {
+    "target": "ESNext",
+    "useDefineForClassFields": true,
+    "lib": ["DOM", "DOM.Iterable", "ESNext"],
+    "allowJs": false,
+    "skipLibCheck": true,
+    "esModuleInterop": false,
+    "allowSyntheticDefaultImports": true,
+    "strict": true,
+    "forceConsistentCasingInFileNames": true,
+    "module": "ESNext",
+    "moduleResolution": "Node",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "jsx": "react-jsx",
+    
+    "typeRoots": ["./node_modules/@types", "./src"], 
+    "baseUrl": "./src", 
+    "paths": {
+      // --- PERBAIKAN DI SINI ---
+      // Ini mengatakan: "Dari 'baseUrl' (yaitu 'src/'), cari 'types.ts' di direktori saat ini."
+      "@root-types": ["./types.ts"] 
+    }
+  },
+  // --- PERBAIKAN DI SINI ---
+  // Ini mengatakan: "Sertakan semua file di 'src/', ditambah 'src/types.ts' (eksplisit),
+  // dan 'src/geojson.d.ts'."
+  "include": ["src", "src/types.ts", "src/geojson.d.ts"], 
+  "references": [{ "path": "./tsconfig.node.json" }]
+}

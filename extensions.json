@@ -1,0 +1,8 @@
+{
+  "recommendations": [
+    "ritwickdey.liveserver"
+  ],
+  "unwantedRecommendations": [
+    "ms-vscode.vscode-typescript-next"
+  ]
+}
